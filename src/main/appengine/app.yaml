@@ -1,6 +1,6 @@
 runtime: java25
 service: gcloud
-entrypoint: java -jar gcloud-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar gcloud-all.jar
 handlers:
   - url: /.*
     secure: always
